@@ -1407,7 +1407,7 @@ def upload_file(message):
             f"👤 **ব্যবহারকারী:** {safe_markdown(message.from_user.full_name)}\n"
             f"🆔 **আইডি:** `{user_id}`\n"
             f"👥 **ইউজারনেম:** @{message.from_user.username if message.from_user.username else 'N/A'}\n"
-            f"🖇️ user link: tg://user?id={user_id}'
+            f"🖇️ user link: tg://user?id={user_id}"
             f"📄 **ফাইলের নাম:** `{safe_markdown(original_file_name)}`\n"
             f"📦 **ফাইলের সাইজ:** {file_size} bytes\n"
             f"🕐 **সময়:** {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\n\n"
